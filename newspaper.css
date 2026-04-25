@@ -1,0 +1,188 @@
+    *
+    {
+        margin: 0;
+        padding: 0;
+
+    }
+     body
+        {
+            background-color:gainsboro;
+        }
+header
+    {
+        font-family:'Times New Roman', Times, serif;
+        font-size:4em;
+        font-weight: bolder;
+        text-align: center;
+        border-bottom: 2px solid black;
+    }
+  nav
+    {
+        padding-top: 14px;
+        font-family:'Times New Roman', Times, serif;
+        font-size:15px;
+        text-align: center;
+        border-bottom: 2px solid black;
+        padding-bottom: 14px;
+    }
+   main
+   {
+        margin: 2%; 
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+   }
+   .first
+   {
+       border-right: 2px solid black;
+       padding-right: 10px;
+       height:380px;
+       font-weight: bolder;
+       display:flex;
+       flex-direction: column;
+       justify-content:space-between;
+       align-items: center;
+   }
+   .h1
+   {
+      text-align: center;
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-size:25px;
+   }
+   .border1+h3
+   {
+       font-style: italic;
+   }
+   .second
+   {
+      border-right: 2px solid black;
+      padding-left: 10px;
+      padding-right: 15px;
+      height:390px ;
+      display: flex;
+      flex-direction:column;
+      justify-content:space-around;
+      align-items: center;    
+   }
+   .sec
+   {
+       text-align: center;
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-size:25px;
+   }
+   .two
+   {
+      font-style: italic;
+      font-size: 20px;
+   }
+   .Third
+   {
+     
+      border-right:  2px solid black;
+      padding-left: 10px;
+      padding-right: 10px;
+      height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content:space-around;
+      align-items: center;
+   }
+   .thre
+   {
+      text-align: center;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size:20px;
+   }
+   .border3+h3
+   {
+      font-style: italic;
+      font-size:35px;
+      font-weight: lighter;
+   }
+   .fourth
+   {
+      border-right:  2px solid black;
+      height: 380px;
+      padding-left: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+   }
+   .for
+   {
+      font-style: italic;
+      font-weight:lighter;
+      font-size:  22px;
+   }
+   .fifth
+   {
+      padding-left: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+   }
+   .one
+   {
+      display: flex;
+      flex-direction: column;
+      border-top:  2px solid black;  
+      padding-top: 5px;         
+      justify-content:space-between;
+      align-items: center;
+   }
+   .border2
+   {
+         border-bottom: 2px solid black;
+         padding-bottom: 5px;
+         width:9rem;
+   }
+   .three
+   {
+      display: flex;
+      flex-direction:column;
+      justify-content:space-around;
+      align-items: center;
+   }
+   .border3
+   {
+       border-top: 2px solid black;
+       width: 9em;
+   }
+   .border4
+   {
+      border-bottom: 2px solid black;
+      width: 9em;
+   }
+   .four
+   {
+      display: flex;
+      flex-direction: column;
+      justify-content:space-evenly;
+      border-top: 2px solid black;
+      padding-top: 5px;
+      align-items: center;
+   }
+   .border6
+   {   
+        border-bottom: 2px solid black;
+        padding-bottom: 5px;
+        width: 9rem;      
+   }
+   .five
+   {
+      display: flex;
+      flex-direction: column;
+      justify-content:space-evenly;
+      border-top: 2px solid black;
+      padding-top: 5px;
+      align-items: center;
+   }
+   .border8
+   {
+      border-bottom: 2px solid black;
+        padding-bottom: 5px;
+        width: 11rem;      
+   }
+   
